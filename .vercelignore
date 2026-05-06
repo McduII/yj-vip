@@ -1,0 +1,17 @@
+# 本地服务器文件（不需要部署到 Vercel）
+minimal-server.js
+server.js
+server-simple.js
+quick-test.js
+test-server.js
+
+# 本地数据目录
+data/
+
+# Node.js 相关
+node_modules/
+package-lock.json
+
+# 其他
+.DS_Store
+*.log
